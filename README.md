@@ -5,7 +5,7 @@ Site personnel de Sebastian Aeschbach : présentation, mandats, prises de positi
 ## Contenu et sources
 
 - Mandat municipal : [PLR Ville de Genève](https://www.associations-plrge.ch/les-associations/ville-de-geneve/personnes/conseillers-municipaux).
-- Mandat cantonal et adresse publique de contact : [Grand Conseil](https://ge.ch/grandconseil/m/gc/depute/2537/).
+- Mandat cantonal : [Grand Conseil](https://ge.ch/grandconseil/m/gc/depute/2537/).
 - Formation et législature municipale : [déclaration officielle de liens d'intérêts 2025](https://www.geneve.ch/document/aeschbach-sebastian-liens-interets-conseil-municipal-geneve-2025).
 - Priorités politiques et première élection en 2020 : lettre personnelle de candidature municipale du 9 septembre 2024, conservée dans les archives privées du propriétaire. La lettre elle-même et les autres documents privés ne sont pas publiés dans ce dépôt.
 - Portrait : séance photo de juillet 2024 (archives personnelles, `photos/wetransfer_photos_2024-07-05_1306/IMG_0793.JPG`), choisi par Sebastian le 9 octobre 2026, recadré au carré 720 px, métadonnées EXIF retirées.
@@ -30,6 +30,6 @@ Le domaine aeschbach.swiss est actuellement payé par Naturalex et enregistré s
 
 ## Vie privée et maintenance
 
-Aucun outil de mesure d'audience, formulaire, police distante ou cookie applicatif. Seuls l'hébergeur et, après activation d'un lien, les destinations externes peuvent traiter les données techniques de connexion. Le contact utilise l'adresse politique déjà publique au Grand Conseil. Ne jamais ajouter au dépôt de correspondance privée, de données administratives, de secrets ou de justificatifs.
+Aucun outil de mesure d'audience, formulaire, police distante ou cookie applicatif. Seuls l'hébergeur et, après activation d'un lien, les destinations externes peuvent traiter les données techniques de connexion. Le contact est la boîte `contact@aeschbach.swiss` (kSuite Infomaniak du domaine, créée le 5 décembre 2026). Ne jamais ajouter au dépôt de correspondance privée, de données administratives, de secrets ou de justificatifs.
 
 Les fichiers `index.html` et `styles.css` constituent la version canonique. Mettre à jour les mandats et les liens si la situation réelle change.
