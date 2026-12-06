@@ -26,10 +26,10 @@ Le domaine personnalisé est à configurer dans Pages **avant** de modifier ses 
 
 ## Propriété du domaine
 
-Le domaine aeschbach.swiss est actuellement payé par Naturalex et enregistré sur le compte Infomaniak NATURALEX (79528). Il doit être rattaché à un compte personnel de Sebastian Aeschbach ou faire l'objet d'une refacturation. Le site personnel ne représente pas Naturalex.
+Depuis le 6 décembre 2026, le domaine aeschbach.swiss est rattaché à l'organisation Infomaniak personnelle de Sebastian Aeschbach. La période en cours, jusqu'au 29 mai 2027, avait été payée par Naturalex. Le site personnel ne représente pas Naturalex.
 
 ## Vie privée et maintenance
 
-Aucun outil de mesure d'audience, formulaire, police distante ou cookie applicatif. Seuls l'hébergeur et, après activation d'un lien, les destinations externes peuvent traiter les données techniques de connexion. Le contact est la boîte `contact@aeschbach.swiss` (kSuite Infomaniak du domaine, créée le 5 décembre 2026). Ne jamais ajouter au dépôt de correspondance privée, de données administratives, de secrets ou de justificatifs.
+Aucun outil de mesure d'audience, formulaire, police distante ou cookie applicatif. Seuls l'hébergeur et, après activation d'un lien, les destinations externes peuvent traiter les données techniques de connexion. Le contact est la boîte `contact@aeschbach.swiss` (service mail Infomaniak du domaine, créée le 6 décembre 2026). Ne jamais ajouter au dépôt de correspondance privée, de données administratives, de secrets ou de justificatifs.
 
 Les fichiers `index.html` et `styles.css` constituent la version canonique. Mettre à jour les mandats et les liens si la situation réelle change.
